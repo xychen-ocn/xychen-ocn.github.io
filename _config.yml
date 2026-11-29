@@ -16,10 +16,10 @@ minimal_mistakes_skin    : "air" #"air" # "air", "aqua", "contrast", "dark", "di
 
 # Site Settings
 locale                   : "en-US"
-title                    : #"An oceanographer who has a passion studying the lower atmosphere and its dance with the upper ocean."
+title                    : " Xuanyu Chen"
 title_separator          : " "
 subtitle                 : " Xuanyu Chen "  #"Xuanyu's Website"  
-description              : #"This site is currently under construction~ If you insist to take a peek, please wear a helmet for your safety and tolerate the messiness."
+description              : " Air-Sea Interaction"
 url                      : "https://xychen-ocn.github.io"  # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "xychen-ocn/xychen-ocn.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -102,15 +102,15 @@ analytics:
 # Site Author
 author:
 #  name             : ""
-  avatar           : "/assets/images/CIRES_ProfHeadShot_smoothed_square.jpg"  # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+  avatar           : "/assets/images/CIRES_ProfHeadShot_bw.jpg"  # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : >
-                     a researcher studying air-sea interaction 🌊☁️ 
+                      my research focuses on the air-sea transition zone  🌊☁️ 
   location         : "Qingdao, China"
   email            : xychen_cirrus@icloud.com
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      # url: "mailto:xuanyu.chen@colorado.edu"
+      # url: "mailto:xychen_cirrus@icloud.com"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
